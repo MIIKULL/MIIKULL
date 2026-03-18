@@ -1,16 +1,100 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MIIKULL/MIIKULL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ===== HEADER ===== -->
+<h2>
+  Hey there, I'm Mikul
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Medium-Light%20Skin%20Tone.png" alt="Wave" width="30" height="30" />
+</h2>
 
-Here are some ideas to get you started:
+<img
+  src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=600&size=24&pause=30000&color=18DEF7&center=true&vCenter=true&width=435&lines=Hello%2C+This+is+Mikul" alt="Typing SVG"
+  alt="Typing SVG"
+/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- ===== BASIC INFO CHIPS ===== -->
+<p>
+  <code>🇨🇳 from China / 🍀 Dublin now</code>
+  &nbsp;
+  <code>🎓 CS TCD Master</code>
+  &nbsp;
+</p>
+
+
+<p>
+  <a href="mailto:miiikulll123@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Mikul.dev-6C9BCF?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/MIIKULL">
+    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=6C9BCF&style=flat-square" alt="Profile Views"/>
+  </a>
+</p>
+
+</div>
+
+---
+
+<!-- ===== ABOUT ME ===== -->
+𝑯𝒊, 𝑰'𝒎 **Mikul** — 𝑰'𝒎 𝒅𝒐𝒊𝒏𝒈 𝒎𝒚 𝒎𝒂𝒔𝒕𝒆𝒓 𝒅𝒆𝒈𝒓𝒆𝒆 𝒊𝒏 𝑻𝑪𝑫, 𝑴𝒂𝒊𝒏𝒍𝒚 𝒍𝒆𝒂𝒓𝒏 𝒗𝒊𝒓𝒕𝒖𝒂𝒍 𝒓𝒆𝒂𝒍𝒊𝒕𝒚, 𝒈𝒓𝒂𝒑𝒉𝒊𝒄𝒔 𝒂𝒏𝒅 𝑼𝑬
+. <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"/>
+
+---
+
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Tech" width="25" height="25" /> **Languages & Tools:**
+
+<!-- 前端 -->
+**Frontend**
+
+<p>
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white"/>
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-%231572B6.svg?style=flat-square&logo=css3&logoColor=white"/>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6.svg?style=flat-square&logo=typescript&logoColor=white"/>
+  <img alt="Vue" src="https://img.shields.io/badge/Vue.js-%2335495e.svg?style=flat-square&logo=vue.js&logoColor=%234FC08D"/>
+  <img alt="React" src="https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB"/>
+</p>
+
+<!-- 后端 -->
+**Backend**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%2343853D.svg?style=flat-square&logo=node.js&logoColor=white"/>
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-%23000.svg?style=flat-square&logo=flask&logoColor=white"/>
+  <img alt="Go" src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white"/>
+</p>
+
+<!-- 数据库 & DevOps -->
+**Database & DevOps**
+
+<p>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white"/>
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=flat-square&logo=mongodb&logoColor=white"/>
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-%23DC382D.svg?style=flat-square&logo=redis&logoColor=white"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-%232496ED.svg?style=flat-square&logo=docker&logoColor=white"/>
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white"/>
+</p>
+
+<!-- 工具 -->
+**Tools**
+
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white"/>
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=flat-square&logo=github-actions&logoColor=white"/>
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-0078d7.svg?style=flat-square&logo=visual-studio-code&logoColor=white"/>
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+  <img alt="Markdown" src="https://img.shields.io/badge/Markdown-%23000000.svg?style=flat-square&logo=markdown&logoColor=white"/>
+</p>
+
+---
+
+<!-- ===== QUOTE ===== -->
+<div align="center">
+
+> *"𝘞𝘦 𝘢𝘳𝘦 𝘢𝘭𝘭 𝘪𝘯 𝘵𝘩𝘦 𝘨𝘶𝘵𝘵𝘦𝘳, 𝘣𝘶𝘵 𝘴𝘰𝘮𝘦 𝘰𝘧 𝘶𝘴 𝘢𝘳𝘦 𝘭𝘰𝘰𝘬𝘪𝘯𝘨 𝘢𝘵 𝘵𝘩𝘦 𝘴𝘵𝘢𝘳𝘴."*
+
+</div>
